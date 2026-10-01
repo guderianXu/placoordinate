@@ -77,7 +77,7 @@ namespace
 
     TEST(CoordinateSystemTypesTest, RejectsEmptyFrameId)
     {
-        EXPECT_THROW(CoordinateFrameId(std::string()), CoordinateValidationError);
+        EXPECT_THROW(CoordinateFrameId(std::string{}), CoordinateValidationError);
         EXPECT_THROW(CoordinateFrameId(std::string(" ")), CoordinateValidationError);
     }
 
