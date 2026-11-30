@@ -5,6 +5,7 @@
 #include "placoordinate/context/SolverFrameDefinition.h"
 #include "placoordinate/context/SpatialReferenceDefinition.h"
 #include "placoordinate/transform/CoordinateTransformService.h"
+#include "placoordinate/transform/LunarGeoTiffTransform.h"
 #include "placoordinate/types/CoordinateErrors.h"
 #include "placoordinate/types/CoordinateFrames.h"
 #include "placoordinate/types/CoordinateIds.h"

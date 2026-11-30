@@ -3,6 +3,7 @@ include(GoogleTest)
 add_executable(test_placoordinate_core
     test_coordinate_system_types.cpp
     test_coordinate_transform_service.cpp
+    test_lunar_geotiff_transform.cpp
 )
 target_link_libraries(test_placoordinate_core PRIVATE
     placoordinate::transform

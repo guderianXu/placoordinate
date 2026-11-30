@@ -49,6 +49,8 @@ target_include_directories(placoordinate_types
 
 add_library(placoordinate_transform STATIC
     src/transform/CoordinateTransformService.cpp
+    src/transform/LunarGeoTiffTags.cpp
+    src/transform/LunarGeoTiffTransform.cpp
 )
 add_library(placoordinate::transform ALIAS placoordinate_transform)
 set_target_properties(placoordinate_transform PROPERTIES
